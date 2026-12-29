@@ -1,0 +1,319 @@
+﻿youGotNoChance   •   Focus 8.2  •  Windows 11 x64  •  EN / DE
+English first. Deutsch weiter unten.
+
+2.675 Domains sind eingebaut. Kein Import erforderlich. Die ersten fünf
+Zeilen sind Kategorien, darunter folgen einzelne Dienste. Social Media
+steuert weitere Plattformen wie Discord und Pinterest. YouTube & Co.
+haben eigene Schalter. Sport ersetzt Cannabis. Die bisherigen Cannabis-
+Domains gehören zu 18+. Selbst eingetragene Domains bleiben unabhängig
+aktiv, auch wenn sie in der eingebauten Liste vorkommen. Bis zu 200 eigene
+Einträge sind zusätzlich möglich. Die PC-Liste ist statisch. Der Browser kann Zusatzlisten laden.
+
+Update von 7.0 bis 8.1
+In der alten Version Turn off oder Power off mit Passwort bestätigen, dann das Fenster mit X schließen.
+8.2 installieren. Bei Nutzung des Browser-Zusatzes den neuen Browser-Ordner
+laden, Version 8.2 prüfen und offene Tabs einmal neu laden.
+
+ENGLISH
+
+The 2,675 built-in domains need no import. The first five rows contain
+categories, followed by individual services. Social Media covers additional
+networks including Discord and Pinterest. YouTube and other named services
+have separate switches. Sports replaces Cannabis. Adult 18+ now includes
+cannabis sites. Up to 200 manual rules remain independent even if they
+overlap a category. This local list is static. Optional browser lists update separately.
+
+Updating from 7.0 through 8.1
+Use Turn off or Power off with your password and close the old window with X.
+Install 8.2. If using the optional browser add-on, reload it from the
+updated Browser folder and refresh open tabs once. Check version 8.2.
+
+1  Choose one copy
+The setup installs to %LOCALAPPDATA%\yougotnochance for your Windows user
+and creates a desktop shortcut. The portable ZIP needs a writable folder.
+Use setup for optional sign-in resume and live browser integration.
+Use the same Windows account for setup, elevation, the app and your browsers.
+Avoid using another person's Windows credentials. The household app password
+is separate from Windows elevation.
+
+These builds are unsigned. Smart App Control can block the app, setup or
+StudyLink. Keep Windows security enabled. This is a preview release. Verify
+it on one PC before relying on it. Share only the clean setup or original
+ZIP. Your own folder contains personal data and a password verifier.
+
+Upgrading from 6.2 or 6.3
+Stop your current mode with the password, unlock and close the old app.
+Keep the old folder. Install 8.2 and decline the final launch prompt.
+Before first launch, copy only schloss.bin, Apps.dat and Fokus.dat if
+present to the installation directory. Never share these files.
+Keep a backup. Do not copy old session files. Only run one version.
+Existing hosts entries persist independently of the app folder.
+
+2  Start
+Open yougotnochance.exe and approve the Windows prompt if you trust this
+build. Choose English or German during setup. In Settings, select the
+language name for 20 dashboard languages. The 18 additional languages
+cover 38 core controls. Help and advanced messages fall back to English.
+Use Light or Dark next to the language to switch the saved theme.
+The tour appears once on first setup. On later launches, enter the password
+to edit for five minutes or continue with settings locked. Interrupted
+study sessions resume directly. The top row contains Lock In, No Mercy, Pit Stop
+and Turn off. For a fresh installation, let the person
+who will control the timer enter a unique 10–128 character password twice.
+There is no remote password reset. This is a voluntary study aid. A local
+administrator can interrupt it, as can force-quitting or changing files.
+
+3  Prepare
+Unlock editing for five minutes. Teal website switches are active. They
+change the shared Windows hosts file for all users. Allow all also removes
+custom domains after confirmation. Use Turn off for a temporary release.
+Custom blocks accepts up to 200 domains, one per line without https:// or
+paths. Only saved changes are kept. Add a program to the normal blocklist
+using Add app. Focus uses a separate list of approved programs.
+
+In Allowed apps & sites, add missing study domains and executable names.
+Check Moodle, school logins, Microsoft 365 and NetAcad before long work.
+All three modes allow new research sites by default. Category rules and
+custom blocks still apply. Unknown distractions can get through.
+To restrict browsing to approved sites, unlock outside a session, open
+Allowed apps & sites, change the web setting and save.
+Notepad, Sticky Notes and OneNote are supported. Browsers can display
+“managed”. Save games before starting. Known game executables may be held
+open, recognized game windows may receive a close request, and unapproved
+windows are minimized. Save work before the end of your break.
+
+4  Modes
+Hover over a mode for details. Lock In runs until stopped with the password.
+During Lock In only,
+type the password and click YouTube to allow the entire service temporarily.
+Enter instead stops focus. The timer never uses this exception.
+Pit Stop repeats 50 minutes of study and 10 minutes of free time.
+Free time releases all app restrictions including adult and custom blocks
+across the PC. Enter the password and click Edit to edit ordinary blocks.
+The timer continues. Editing expires in five minutes or at break end.
+The study allowlist is editable outside focus only.
+No Mercy repeats 50 minutes of study and 10 minutes of recovery. All study restrictions stay active. Take a screen break if you can.
+
+5  Power and sign-in
+Stop focus with the password to return to ordinary rules. Turn off asks
+for the password, stops the timer and suspends the app's blocks without
+closing. Your preferences remain available. Click X during the five-minute
+unlock to exit, or unlock again. While locked, X minimizes. Before setting
+a first password you may exit without one. Turn on restores normal rules.
+Starting again also restores them. Until then, paused hosts entries remain
+commented out and readable on disk, including across Windows restarts.
+
+Setup offers optional sign-in resume. StudyLink.exe /resume checks only
+for an interrupted session in this installation. At the next sign-in it
+requests elevation for the app. A new full study period starts in the
+saved mode. Time offline is not a free break. Declining elevation or
+disabling the startup entry prevents automatic resume. Without sign-in
+resume, reopen the same EXE manually. This is not a system service.
+A forced exit during a break can leave blocks inactive until restart of
+the app. Sleep can advance the current phase. Check the visible timer.
+
+6  Optional live browser extension
+Disable the previous extension during setup to release StudyLink. Reload
+8.2, review the new permissions and enable it again. OFF means Turn off. ON means study, FREE
+means Pit Stop free time. An exclamation mark signals a video rule error.
+During blocking, the extension pauses HTML media and stops new requests
+from YouTube players to googlevideo.com. Buffered data is not erased.
+Press Play to resume. On release the extension retries failed navigations
+on YouTube, youtu.be, YouTube Kids, Twitch, ORF and NDR up to six times
+over about 90 seconds. It checks navigation status locally and keeps
+affected error URLs in RAM. Browser policy and DNS delays may still
+require Ctrl + F5 in the affected tab.
+
+Keep Browser link enabled during setup to register the local connection.
+Open brave://extensions, chrome://extensions or edge://extensions in
+each profile. Enable Developer mode, select Load unpacked and select
+%LOCALAPPDATA%\yougotnochance\Browser
+Reload existing tabs once after installation. Keep the directory in place.
+This is a manual developer installation. It is not a store extension.
+If a profile or organization prohibits it, leave those protections on.
+The extension requires broad access to HTTP and HTTPS tabs so it can pause
+HTML audio/video and cover blocked pages, including already loaded tabs.
+The desktop helper reads BrowserState.json locally about four times a
+second. It sends effective domain rules, language and focus status to the
+extension. No browsing history, passwords, images or media are sent to the
+app or an external server. Domain rules are stored in plain text.
+Pin the extension. ON indicates focus. ? means the local link is missing.
+Click the icon to retry. Last known rules may remain after a disconnect.
+No extension means no reliable stop for buffered tabs. Native players,
+private profiles, protected pages, suspended tabs, browser permissions,
+virtual machines and some embedded players may limit enforcement.
+No AI classifier is included.
+
+7  Check before use
+During study check NetAcad, a new maths site and a blocked service.
+Check URLBlocklist and URLAllowlist at brave://policy, chrome://policy or
+edge://policy. Reload policies if necessary. Filters cannot judge material
+inside an allowed site or guarantee coverage of every shopping/adult page.
+
+8  Removal
+Stop the timer and use Turn off, then X. Remove the browser extension
+from each profile, close browsers and run setup again. Choose No at the
+update question to uninstall. Settings are retained. The installer removes
+its own shortcut, optional startup entry and browser registration values.
+For portable use, remove the folder after shutdown. Turn off leaves
+inactive comments in hosts. To remove the app's hosts block completely,
+use Allow all while unlocked before removing the program. This clears
+your custom domain list. Back it up first.
+
+DEUTSCH
+
+1  Installation und Umstieg
+Setup installiert für dein Windows-Konto unter %LOCALAPPDATA%\yougotnochance
+und erstellt eine Desktop-Verknüpfung. Die ZIP ist die portable Variante.
+Für den optionalen Anmeldestart und die Browser-Verbindung nutze das Setup.
+Verwende für Installation, Admin-Bestätigung und Browser dasselbe Konto.
+Die App ist eine unsignierte Vorabversion. Smart App Control kann Setup,
+App oder StudyLink blockieren. Lass den Windows-Schutz eingeschaltet.
+Teile ausschließlich das ursprüngliche Setup oder die unveränderte ZIP.
+
+Vor dem Umstieg alten Fokus mit Passwort beenden, entsperren und mit X
+schließen. Alten Ordner behalten. Nach der Installation die letzte Frage
+zum sofortigen Start mit Nein beantworten. Vor dem ersten Start bei Bedarf
+schloss.bin, Apps.dat und Fokus.dat neben die neue EXE kopieren. Keine
+Timerdateien übernehmen. Nur eine Version gleichzeitig verwenden.
+
+2  Erste Schritte
+Beim Start fragt Windows automatisch nach Adminrechten. Im Assistenten
+Deutsch oder Englisch wählen. Unter Einstellungen den Sprachnamen anklicken.
+Für 18 weitere Sprachen sind 38 zentrale Bezeichnungen übersetzt. Längere
+Hinweise und zusätzliche Dialoge erscheinen auf Englisch. Hell und Dunkel
+werden auf dem PC gespeichert. Die Einführung erscheint einmal zur Ersteinrichtung. Beim
+normalen Start öffnet das Passwort die Bearbeitung für fünf Minuten.
+Ohne Passwort bleibt die Bearbeitung gesperrt. Aktive Lernsitzungen
+werden direkt fortgesetzt. Oben stehen Lock In, No Mercy, Pit Stop und
+Turn off. Bei der Einrichtung ein eigenes Passwort mit 10 bis
+128 Zeichen zweimal eingeben. Wenn deine Mutter den Ausstieg kontrollieren
+soll, kann sie es selbst eingeben. Keine Wiederherstellung per E-Mail.
+Das App-Passwort ist unabhängig vom Windows-Kennwort.
+
+3  Vorbereitung
+Türkis bedeutet gesperrt. Die Schalter ändern die hosts-Datei für alle
+Benutzer des PCs. Freigeben entfernt nach Bestätigung auch eigene Domains.
+Turn off behält die Auswahl. Eigene Sperren nimmt bis zu 200 Domains an,
+je eine pro Zeile ohne https:// oder Pfad. Änderungen speichern.
+In der Freigabeliste stehen Lernprogramme und Websites. Fehlende EXE-Namen
+und Domains ergänzen. Notepad, Kurznotizen und OneNote sind berücksichtigt.
+Teste Schullogins, NetAcad und Moodle. Alle drei Modi erlauben die freie
+Recherche auf neuen Seiten. Kategorien und eigene Sperren bleiben wirksam.
+Unbekannte Ablenkungen können durchkommen. Für strengere Regeln außerhalb
+des Fokus entsperren, Freigabeliste öffnen, die Einstellung für freie
+Recherche ändern und speichern.
+Browser können als verwaltet
+erscheinen. Spiele speichern und vorher schließen. Bekannte Spieldateien
+können gesperrt werden, erkannte Fenster eine Schließanfrage erhalten.
+Nicht erlaubte Programme werden minimiert.
+
+4  Modi
+Mit der Maus über einen Modus fahren, um die Erklärung zu sehen.
+Lock In bleibt bis zum Passwort aktiv. In Lock In erlaubt die Eingabe
+des Passworts mit anschließendem Klick auf YouTube den ganzen Dienst.
+Enter beendet den Fokus. Im Timer gibt es diese Ausnahme nicht.
+Pit Stop wiederholt 50 Minuten Lernen und 10 Minuten Freizeit.
+In der Freizeit pausieren alle Sperren der App, auch 18+ und eigene
+Domains auf dem ganzen PC. Passwort eingeben und Bearbeiten anklicken.
+Die normalen Sperren lassen sich ändern. Die Zeit läuft weiter. Bearbeiten
+endet nach fünf Minuten oder spätestens mit der Pause. Die Freigabeliste
+ist nur außerhalb des Fokus bearbeitbar.
+No Mercy lässt auch in der zehnminütigen Erholungsphase nur die Lernregeln
+aktiv. Nach der Pause startet eine neue Lernphase von 50 Minuten.
+
+5  Ausschalten und Neustart
+Fokus beenden kehrt zu den normalen Regeln zurück. Turn off mit Passwort
+beendet den Timer und pausiert alle Sperren. Das Fenster bleibt offen.
+Während der fünfminütigen Freigabe schließt X die App. Gesperrt minimiert
+X nur. Vor der ersten Passwortvergabe ist Schließen jederzeit möglich.
+Turn on oder erneutes Öffnen aktiviert die normale Auswahl. Bis dahin
+bleiben die Einträge in hosts als lesbare Kommentare erhalten.
+Bei der Installation kannst du den Start nach der Anmeldung aktivieren.
+Bei einer unterbrochenen Sitzung fragt Windows erneut nach Adminrechten.
+Danach startet ein voller Lernblock im gespeicherten Modus. Bei Ablehnung
+oder deaktiviertem Autostart musst du die App selbst öffnen. Die App ist
+kein Systemdienst. Ein erzwungenes Ende während einer Pause kann bis zum
+erneuten Start Sperren aufheben. Standby zählt zur aktuellen Phase.
+
+6  Browser-Zusatz und Test
+Für das Update den alten Zusatz kurz deaktivieren, damit StudyLink beendet
+wird. Nach der Installation 8.2 neu laden, Berechtigungen prüfen und wieder
+aktivieren. Zum Test den Zusatz anheften. OFF steht für Turn off, ON für Lernen und FREE für
+die freie Pit-Stop-Pause. Bei ! konnte die Videoregel nicht gesetzt werden.
+Der Zusatz pausiert gesperrte HTML-Medien, verdeckt die Seite und
+unterbindet neue googlevideo.com-Anfragen von YouTube-Playern.
+Er verwirft keine bereits im Browserpuffer vorhandenen Daten.
+Mit der Freigabe kannst du ein pausiertes Video selbst fortsetzen.
+Bei Fehlern versucht er im selben Tab erneut zu laden. Das gilt für
+YouTube, youtu.be, YouTube Kids, Twitch, ORF und NDR, bis zu sechsmal
+innerhalb von etwa 90 Sekunden. Die Erweiterung prüft dafür lokal den
+Navigationsstatus und merkt sich die betroffenen Fehler-URLs im RAM.
+Bei Browser- oder DNS-Verzögerungen kann eine Seite länger gesperrt bleiben.
+Wenn nötig, nur den betroffenen Tab mit Strg + F5 neu laden.
+
+Beim Setup die lokale Browser-Verbindung aktivieren. In jedem genutzten
+Profil brave://extensions, chrome://extensions oder edge://extensions
+öffnen. Entwicklermodus einschalten, Entpackte Erweiterung laden wählen
+und diesen Ordner auswählen
+%LOCALAPPDATA%\yougotnochance\Browser
+Bereits offene Tabs nach der Installation einmal neu laden. Den Zusatz
+anheften. ON bedeutet Fokus. Ein Fragezeichen signalisiert eine fehlende
+Verbindung. Ein Klick versucht die Verbindung erneut. Bei einem Abbruch
+können zuletzt empfangene Regeln aktiv bleiben.
+Dies ist eine manuell geladene Erweiterung. Sie braucht Zugriff auf HTTP-
+und HTTPS-Seiten für das Pausieren laufender Medien und das Verdecken
+gesperrter Tabs. StudyLink liest BrowserState.json etwa viermal pro Sekunde
+und sendet Status, Sprache und Domainregeln lokal an die Erweiterung.
+Keine Chronik, Passwörter oder Videodaten werden an die App übertragen.
+Die Domainregeln stehen im Klartext auf dem PC.
+
+Teste die Pause von Pit Stop mit einem Video. Beim nächsten Lernblock sollte die
+Wiedergabe stoppen. Kontrolliere URLBlocklist und URLAllowlist im Browser
+unter brave://policy, chrome://policy oder edge://policy. Profile ohne
+Zusatz, geschützte Seiten, inaktive Tabs, eingebettete Player und virtuelle
+Maschinen können die Wirkung einschränken. Die App erkennt keine Inhalte
+innerhalb erlaubter Domains. Keine vollständige Garantie gegen Shopping
+oder Pornografie. Keine KI-Analyse.
+
+7  Deinstallation
+Turn off, dann X. Browser-Zusatz in jedem Profil entfernen, Browser
+schließen und Setup erneut öffnen. Bei der Updatefrage Nein wählen.
+Eigene Einstellungen bleiben erhalten. Zum vollständigen Entfernen der
+hosts-Einträge vorher entsperren und Freigeben wählen. Dabei wird die
+eigene Domainliste gelöscht, daher vorher sichern.
+
+Source and tests / Quellcode und Tests
+The portable ZIP contains Source. On Linux x86-64 use GCC, GNU binutils
+with i386pep, Python 3 and Inkscape. In Source run python3 build.py.
+Use sh test.sh and node addontest.js for simulated tests. The optional
+browser_test.py requires Playwright and a working local Chromium.
+Generated DLL stubs are linker inputs only. Never distribute them.
+
+8.2  /  Daily browser lists · Tägliche Browserlisten
+
+The live extension checks for additional adult and gambling domains on first
+use and daily while the browser is running. It downloads two plain text
+lists over HTTPS from The Block List Project. The host sees the download
+request and IP address. Browsing history is not sent. Data stays in the
+profile via unlimitedStorage. The last validated list is retained on download
+failure. Hover over the pinned extension to see the active count, date or
+an error. A count of zero can mean a free break or a disabled category.
+New page and frame requests only. Incorrect matches are possible.
+Pit Stop breaks and Turn off suspend the lists. They do not update hosts.
+Switch the category off outside focus if a site is incorrectly filtered.
+
+Der Zusatz prüft beim ersten Start und täglich im laufenden Browser
+zwei Textlisten für 18+ und Glücksspiel. Die Quelle sieht den HTTPS-Abruf
+und die IP-Adresse, keine Chronik. Das Profil speichert die letzte geprüfte
+Fassung lokal. Bei einem Downloadfehler bleibt sie erhalten. Der Hinweis
+am Erweiterungssymbol zeigt die Zahl aktiver Zusatzregeln und den Stand
+oder einen Fehler. Die Regeln gelten für neue Seiten und eingebettete
+Seiten im jeweiligen Profil. Fehlzuordnungen sind möglich. Bei Fehlern
+außerhalb des Fokus die betreffende Kategorie abschalten. Turn off und
+die freie Pit-Stop-Pause pausieren diese Listen. Sie ändern hosts nicht.
+
+Source / Quelle  ·  The Block List Project
+https://github.com/blocklistproject/Lists
+https://blocklistproject.github.io/Lists/alt-version/porn-nl.txt
+https://blocklistproject.github.io/Lists/alt-version/gambling-nl.txt

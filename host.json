@@ -1,0 +1,9 @@
+{
+  "name": "app.yougotnochance.study",
+  "description": "Local study status",
+  "path": "StudyLink.exe",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://gioglicpnbgchgcfcodlmkemgfdkojlg/"
+  ]
+}
