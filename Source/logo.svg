@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="youGotNoChance — Focus">
+<defs>
+ <linearGradient id="glass" x1=".13" y1="0" x2=".84" y2="1">
+ <stop stop-color="#155b60"/><stop offset=".52" stop-color="#103338"/><stop offset="1" stop-color="#071e25"/>
+ </linearGradient>
+ <linearGradient id="ribbon" x1=".9" y1=".1" x2=".15" y2="1">
+ <stop stop-color="#86ffe0"/><stop offset="1" stop-color="#21c3ae"/>
+ </linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2=".2" y2="1">
+ <stop stop-color="#5a9994"/><stop offset="1" stop-color="#235259"/>
+ </linearGradient>
+</defs>
+<path d="M128 5C183 5 210 5 230 26S251 74 251 128 251 210 230 230 183 251 128 251 46 251 26 230 5 183 5 128 5 46 26 26 73 5 128 5Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="3"/>
+<path d="M41 63H70Q88 63 98 77L127 117 103 148Z" fill="#fff"/>
+<path d="M77 202L165 75Q174 62 191 62H218L130 189Q121 202 104 202Z" fill="url(#ribbon)"/>
+</svg>
