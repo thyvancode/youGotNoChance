@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "youGotNoChance \u2022 Live",
+  "version": "8.2",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAm+x95M95//Nfl9CgL7E2Cag1O9Ww3ifS3tj9JUydQuMhsVdENi5gTLnleWMmWvygamq2a9WVt6WWUjgsL0g7u3Xje2tLj3BMuRohimu9AhLaYxAAoNCClahTu3mNDqcpjsDfFKXCU2ZroyeKY0wdj6uBFoecqNgwRJPkOfhNHKgepCEYLwdPTsYvygmUIgZRdWQ2FQVVsZqMu/wHE3PQQMgfX+9FTAP4XztVtDDeLklt6BNWnxv+rbwWkmn2RVVy0tod+1aTUoe0K3ap+PVLr0mNF+PfLi4lTs/tlQ6XLreDfgD9JzXCznYMjX9iQCD+p6k9cLrhLh45T66RqwXe7QIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "alarms",
+    "storage",
+    "declarativeNetRequest",
+    "webNavigation",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_title": "yougotnochance",
+    "default_icon": {
+      "16": "focus16.png",
+      "32": "focus32.png",
+      "48": "focus48.png",
+      "128": "focus128.png"
+    }
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "filter.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.youtu.be/*",
+    "*://*.youtubekids.com/*",
+    "*://*.orf.at/*",
+    "*://*.ndr.de/*",
+    "*://*.twitch.tv/*",
+    "https://blocklistproject.github.io/*"
+  ],
+  "icons": {
+    "16": "focus16.png",
+    "32": "focus32.png",
+    "48": "focus48.png",
+    "128": "focus128.png"
+  }
+}
